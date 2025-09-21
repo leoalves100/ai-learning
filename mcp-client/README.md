@@ -1,7 +1,7 @@
-# Build an MCP client
+# MCP Client
 
-Get started building your own client that can integrate with all MCP servers.
+## Executando o projeto
 
-[Documentation](https://modelcontextprotocol.io/docs/develop/build-client#next-steps)
-
-[Exemples](https://modelcontextprotocol.io/clients) clients
+```bash
+uv run client.py <pasta-do-mcp-server-weather>
+```
